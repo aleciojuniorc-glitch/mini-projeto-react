@@ -5,7 +5,7 @@ Aplicação web responsiva desenvolvida com React para explorar Pokémon por mei
 ## Acesso ao projeto
 
 - **Repositório:** https://github.com/aleciojuniorc-glitch/mini-projeto-react
-- **Aplicação publicada:** o deploy independente será adicionado após a criação do projeto na Vercel.
+- **Aplicação publicada:** https://mini-projeto-react-rho.vercel.app
 
 ## Capturas de tela
 
